@@ -1,0 +1,2822 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Incubating evidence and open questions about the agent home pattern">
+      
+      
+      
+        <link rel="canonical" href="https://magitech-ai.github.io/agents-home-pattern/REPO_AS_AGENT_GROUNDING/">
+      
+      
+        <link rel="prev" href="../field-notes/2026-12-03-docs-site-canon/">
+      
+      
+        <link rel="next" href="../WORKFLOW/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Repo as agent grounding - Agent Home Pattern</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="purple" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#grounding-the-repo-is-the-agent-and-the-agent-is-the-repo" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Agent Home Pattern" class="md-header__button md-logo" aria-label="Agent Home Pattern" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Agent Home Pattern
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Repo as agent grounding
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="purple" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="purple" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/magitech-ai/agents-home-pattern" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    magitech-ai/agents-home-pattern
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Agent Home Pattern" class="md-nav__button md-logo" aria-label="Agent Home Pattern" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Agent Home Pattern
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/magitech-ai/agents-home-pattern" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    magitech-ai/agents-home-pattern
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pattern
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pattern
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CONFORMANCE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pilot conformance claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GLOSSARY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../harness-matrix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Harness evidence matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../open-questions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open questions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Field notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-11
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    2026-11
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-initial-pilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Initial Magitech pilot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-fresh-opencode-onboarding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fresh OpenCode onboarding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-antigravity-onboarding-evaluations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Antigravity onboarding evaluations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-repository-map-maintenance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repository map maintenance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-repo-map-drift-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repo map drift check
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-23-repo-map-drift-gate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tiered repo-map drift gate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-cross-repo-work-phase/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cross-repo work phase
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-magecode-native-home-agent/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Native home agent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-measured-self-improvement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Measured self-improvement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-onboarding-ux-for-agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Onboarding UX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-component-creation-gap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Component-creation gap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-single-issue-to-pr-loop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Single issue-to-PR loop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-code-changing-loop-pilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Code-changing loop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-stage-a-independent-reviewer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stage A independent reviewer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-stage-b-reviewer-eval/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stage B reviewer evaluation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-stage-b2-real-and-injection-eval/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stage B2 real/injection evaluation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-reviewer-model-proof/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reviewer model proof
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-20-reviewer-evidence-gaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reviewer evidence gaps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-20-reviewer-false-positive-remediation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reviewer false-positive remediation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-20-multi-run-reviewer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multi-run reviewer prototype
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-20-conformance-claims/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Checkable conformance claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-11-19-passive-reminders-pilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Passive cross-session reminders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    2026-12
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-12-03-agent-merge-authority/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agent merge authority
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-12-03-cross-repo-stacked-prs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cross-repo stacked PRs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-12-03-checkout-worktree-lifecycle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Checkout and worktree lifecycle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-12-03-repo-map-drift-in-practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repo-map drift in practice
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-12-03-reviewer-provider-diversity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reviewer-provider diversity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-12-03-setup-skill-first/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup skill first
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../field-notes/2026-12-03-docs-site-canon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared docs-site skill
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Research
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repo as agent grounding
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repo as agent grounding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-five-distinctions-the-thesis-blurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Five distinctions the thesis blurs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-what-primary-sources-actually-establish" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. What primary sources actually establish
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. What primary sources actually establish">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-a-repo-can-carry-an-agents-definition-and-run-it-on-triggers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 A repo can carry an agent's definition and run it on triggers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-specialization-routing-and-a-single-front-door-are-standard-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Specialization, routing and a single front door are standard patterns
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-protocol-boundaries-mcp-is-not-a2a-and-neither-is-an-org-chart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Protocol boundaries: MCP is not A2A, and neither is an org chart
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-safety-trust-and-verification-boundaries-vendors-actually-require" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Safety, trust and verification boundaries vendors actually require
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-our-current-achieved-state-in-facts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Our current achieved state, in facts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-verdict-useful-north-star-and-premature-leap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Verdict: useful north star and premature leap
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Verdict: useful north star and premature leap">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-supported-by-evidence-today" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Supported by evidence today
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-design-hypotheses-plausible-not-yet-evidenced-by-us" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Design hypotheses (plausible, not yet evidenced by us)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-speculative-marketing-flavoured" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Speculative / marketing-flavoured
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-staged-adoption-recommendation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Staged adoption recommendation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Staged adoption recommendation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#build-now-cheap-reversible-evidence-generating" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Build now (cheap, reversible, evidence-generating)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#later-only-after-the-prerequisites-in-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Later (only after the prerequisites in §6)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-would-falsify-the-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What would falsify the idea
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#required-safety-trust-boundaries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Required safety / trust boundaries
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-cart-before-the-horse-missing-prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. "Cart before the horse": missing prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-unresolved-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Unresolved questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#source-index-all-fetched-2026-11-19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Source index (all fetched 2026-11-19)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contributing
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../WORKFLOW/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Evidence workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../agents/issue-tracker/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Issue tracker
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../agents/triage-labels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Triage labels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../agents/domain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Domain docs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-five-distinctions-the-thesis-blurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Five distinctions the thesis blurs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-what-primary-sources-actually-establish" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. What primary sources actually establish
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. What primary sources actually establish">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-a-repo-can-carry-an-agents-definition-and-run-it-on-triggers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 A repo can carry an agent's definition and run it on triggers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-specialization-routing-and-a-single-front-door-are-standard-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Specialization, routing and a single front door are standard patterns
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-protocol-boundaries-mcp-is-not-a2a-and-neither-is-an-org-chart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Protocol boundaries: MCP is not A2A, and neither is an org chart
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-safety-trust-and-verification-boundaries-vendors-actually-require" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Safety, trust and verification boundaries vendors actually require
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-our-current-achieved-state-in-facts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Our current achieved state, in facts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-verdict-useful-north-star-and-premature-leap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Verdict: useful north star and premature leap
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Verdict: useful north star and premature leap">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-supported-by-evidence-today" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Supported by evidence today
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-design-hypotheses-plausible-not-yet-evidenced-by-us" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Design hypotheses (plausible, not yet evidenced by us)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-speculative-marketing-flavoured" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Speculative / marketing-flavoured
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-staged-adoption-recommendation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Staged adoption recommendation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Staged adoption recommendation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#build-now-cheap-reversible-evidence-generating" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Build now (cheap, reversible, evidence-generating)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#later-only-after-the-prerequisites-in-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Later (only after the prerequisites in §6)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-would-falsify-the-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What would falsify the idea
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#required-safety-trust-boundaries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Required safety / trust boundaries
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-cart-before-the-horse-missing-prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. "Cart before the horse": missing prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-unresolved-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Unresolved questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#source-index-all-fetched-2026-11-19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Source index (all fetched 2026-11-19)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="grounding-the-repo-is-the-agent-and-the-agent-is-the-repo">Grounding "the repo is the agent and the agent is the repo"<a class="headerlink" href="#grounding-the-repo-is-the-agent-and-the-agent-is-the-repo" title="Permanent link">&para;</a></h1>
+<p><strong>Research date:</strong> 2026-11-19. <strong>Mode:</strong> read-only primary-source research; this file is the
+only file written. <strong>Thesis under test</strong> (user's words): "the repo is the agent and the agent is
+the repo; each repo has a specialized agent; an agents-home/org agent orchestrates them; the user
+talks only to the home agent."</p>
+<p><strong>How to read this report.</strong> <code>[FACT]</code> means the statement is quoted or closely paraphrased from
+the linked primary source or local file, checked on the date above. <code>[INFERENCE]</code> means our
+reasoning from those facts and is explicitly not a claim made by the source. Vendor docs are a
+moving target; re-check URLs before relying on them. Where a source is affiliated with the idea
+it describes, that is called out rather than hidden. This report complements
+<code>SOFTWARE_FACTORY_GROUNDING.md</code> (in <code>agents-home/docs/research/</code>); it does not repeat its GitHub
+Issues/Discussions analysis.</p>
+<hr />
+<h2 id="1-five-distinctions-the-thesis-blurs">1. Five distinctions the thesis blurs<a class="headerlink" href="#1-five-distinctions-the-thesis-blurs" title="Permanent link">&para;</a></h2>
+<p>These are analytical definitions (<code>[INFERENCE]</code>) anchored to facts where a source uses the same
+concept. They matter because the thesis is only defensible if each term is kept separate.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Term</th>
+<th style="text-align: left;">Precise meaning</th>
+<th style="text-align: left;">Nearest primary-source anchor</th>
+<th style="text-align: left;">Does the source actually say this?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>repo-as-state</strong></td>
+<td style="text-align: left;">The repository is durable, versioned state: code, history, issues, <code>AGENTS.md</code>, skills, CI. It is <em>read</em> by an agent; it does not itself act.</td>
+<td style="text-align: left;"><code>[FACT]</code> "Code stays where it is, and each repo keeps its history, remote and issue tracker." (<a href="https://www.aihero.dev/the-home-repo-pattern">https://www.aihero.dev/the-home-repo-pattern</a>); <code>[FACT]</code> "each repository remains the source of truth for its code" (<code>/mnt/storage/projects/magitech/agents-home/AGENTS.md</code>)</td>
+<td style="text-align: left;">Yes.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>repo-as-agent</strong></td>
+<td style="text-align: left;">Repo <em>contents</em> (instructions, skills, workflow files) configure an agent that runs when triggered. The repo is the agent's definition and memory, not a literal reasoning entity.</td>
+<td style="text-align: left;"><code>[FACT]</code> "GitHub Agentic Workflows are AI-powered repository automations that you define in markdown and run as GitHub Actions workflows." (<a href="https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows">https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows</a>)</td>
+<td style="text-align: left;">Yes, in this limited sense; no vendor says a repo <em>is</em> an agent.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>agent-per-repo</strong></td>
+<td style="text-align: left;">A distinct, persistent agent identity/service bound to one repo, as a member of a fleet of such agents.</td>
+<td style="text-align: left;"><code>[FACT]</code> project-scoped <code>.claude/agents/</code> are "ideal for subagents specific to a codebase. Check them into version control so your team can use and improve them collaboratively." (<a href="https://code.claude.com/docs/en/subagents">https://code.claude.com/docs/en/subagents</a>); <code>[FACT]</code> Copilot automations are "scoped to" and act "within the repository where they are configured" (<a href="https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations">https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations</a>)</td>
+<td style="text-align: left;">No. Sources offer repo-<em>scoped</em> agents and automations, not an autonomous agent per repo with cross-repo identity.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>orchestrator / router</strong></td>
+<td style="text-align: left;">A component that decides which specialist runs next, either by model decision or by code.</td>
+<td style="text-align: left;"><code>[FACT]</code> "There are two main ways to orchestrate agents: 1. Allowing the LLM to make decisions ... 2. Orchestrating via code." (<a href="https://openai.github.io/openai-agents-python/multi_agent/">https://openai.github.io/openai-agents-python/multi_agent/</a>); <code>[FACT]</code> ADK collaborative workflows let "a single agent to act in a dynamic coordinator role" (<a href="https://google.github.io/adk-docs/workflows/">https://google.github.io/adk-docs/workflows/</a>)</td>
+<td style="text-align: left;">Yes, as a first-class pattern.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>user-facing single point of contact</strong></td>
+<td style="text-align: left;">One conversation the human talks to, while specialists work behind it and return results.</td>
+<td style="text-align: left;"><code>[FACT]</code> "Use agents as tools when a specialist should help with a bounded subtask but should not take over the user-facing conversation." (<a href="https://openai.github.io/openai-agents-python/multi_agent/">https://openai.github.io/openai-agents-python/multi_agent/</a>); <code>[FACT]</code> subagents "do that work in its own context and returns only the summary" (<a href="https://code.claude.com/docs/en/subagents">https://code.claude.com/docs/en/subagents</a>)</td>
+<td style="text-align: left;">Yes, as a first-class pattern.</td>
+</tr>
+</tbody>
+</table>
+<p><code>[INFERENCE]</code> The phrase "the repo is the agent and the agent is the repo" is a rhetorical
+compression of <strong>repo-as-state + repo-as-agent</strong>. It is not a claim any vendor makes, and it
+hides the hard part: an agent needs a runtime, credentials, a session, a tool budget and a
+verification gate — none of which a repository supplies by itself.</p>
+<hr />
+<h2 id="2-what-primary-sources-actually-establish">2. What primary sources actually establish<a class="headerlink" href="#2-what-primary-sources-actually-establish" title="Permanent link">&para;</a></h2>
+<h3 id="21-a-repo-can-carry-an-agents-definition-and-run-it-on-triggers">2.1 A repo can carry an agent's definition and run it on triggers<a class="headerlink" href="#21-a-repo-can-carry-an-agents-definition-and-run-it-on-triggers" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>[FACT]</code> GitHub Agentic Workflows: "You still define guardrails in frontmatter, such as
+  triggers, permissions, and safe outputs." Each workflow has "<strong>Frontmatter</strong> (YAML between
+  <code>---</code> markers): Configures when the workflow runs, what permissions it has, and what write
+  operations are allowed" and a "<strong>Markdown body</strong>: Contains your natural language instructions
+  that the AI agent follows." Steps: "Compile the markdown workflow file into a <code>.lock.yml</code>
+  GitHub Actions workflow file"; "Commit and push both files to the default branch."
+  (<a href="https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows">https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows</a>)</li>
+<li><code>[FACT]</code> Same page, example tasks: "Triaging incoming issues and labeling them by type and
+  priority"; "Investigating CI failures and suggesting fixes"; "Keeping documentation up to date
+  with code changes." Engines: "GitHub Copilot ... Anthropic Claude, OpenAI Codex, Google
+  Gemini" chosen via the <code>engine</code> property.</li>
+<li><code>[FACT]</code> Copilot automations: "Automations let you run Copilot cloud agent automatically on a
+  schedule, in response to events in a repository, or programmatically via the API." Triggers
+  include "When an issue is created", "When a pull request is opened", "When a pull request is
+  synchronized", "On a schedule." (<a href="https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations">https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations</a>)</li>
+<li><code>[FACT]</code> Same page, an important scoping limit: "GitHub tools can only take action in the
+  single repository the automation is scoped to. Tools from MCP servers aren't limited to that
+  repository." Also: "Automations are stored separately from your repository's contents. They
+  are not committed to Git, so they are not versioned alongside your code or managed through pull
+  requests." (Contrast with Agentic Workflows, which <em>are</em> committed.)</li>
+<li><code>[FACT]</code> Cross-repo execution exists but as a <em>session property</em>, not a fleet: cloud sandbox
+  sessions "can span across repositories in one organization. Changes can be made across
+  multiple repositories"; GitHub Actions-based sessions "require a repository. Changes are made
+  only in the specific, single repository context."
+  (<a href="https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent">https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent</a>)</li>
+<li><code>[FACT]</code> Codex Cloud: "Each task has its own workspace and can keep working while your
+  computer is asleep"; "ask Codex to check out any repository available to Codex through your
+  connected GitHub or GitLab account"; "a published environment lets you reuse the same setup
+  across tasks"; you "commit or open a pull request when you're ready."
+  (<a href="https://developers.openai.com/codex/cloud/">https://developers.openai.com/codex/cloud/</a>)</li>
+<li><code>[INFERENCE]</code> This is the strongest support for the thesis: the "repo carries its own agent"
+  idea is a real, shipped GitHub feature. But it is an <strong>automation scoped to a repo</strong>, not an
+  autonomous peer agent that another agent delegates to. Note also that Codex Cloud's PR step is
+  explicitly "when you're ready" — human-gated, not autonomous.</li>
+</ul>
+<h3 id="22-specialization-routing-and-a-single-front-door-are-standard-patterns">2.2 Specialization, routing and a single front door are standard patterns<a class="headerlink" href="#22-specialization-routing-and-a-single-front-door-are-standard-patterns" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>[FACT]</code> Claude Code subagents: "Subagents are specialized AI assistants that handle specific
+  types of tasks... Each subagent runs in its own context window with a custom system prompt,
+  specific tool access, and independent permissions." "Claude uses each subagent's description
+  to decide when to delegate tasks." "The first filter removes these tools from every subagent";
+  a coordinator example uses <code>tools: Agent(worker, researcher), Read, Bash</code> described as
+  "Coordinates work across specialized agents."
+  (<a href="https://code.claude.com/docs/en/subagents">https://code.claude.com/docs/en/subagents</a>)</li>
+<li><code>[FACT]</code> Same page, scope and isolation: subagent files can be "Managed settings"
+  (organization-wide), project (<code>.claude/agents/</code>), user (<code>~/.claude/agents/</code>) or plugin-scoped;
+  "To give the subagent an isolated copy of the repository instead, set <code>isolation: worktree</code>."
+  Also: "Subagents work within a single session" — separate/multi-session coordination is a
+  <em>different</em> feature (background agents, cross-session messaging, agent teams), not the same
+  primitive.</li>
+<li><code>[FACT]</code> OpenAI Agents SDK: "Handoffs allow an agent to delegate tasks to another agent. This
+  is particularly useful in scenarios where different agents specialize in distinct areas."
+  "Handoffs are represented as tools to the LLM... <code>transfer_to_refund_agent</code>." Example:
+  <code>triage_agent = Agent(name="Triage agent", handoffs=[billing_agent, handoff(refund_agent)])</code>.
+  "Handoffs stay within a single run." (<a href="https://openai.github.io/openai-agents-python/handoffs/">https://openai.github.io/openai-agents-python/handoffs/</a>)</li>
+<li><code>[FACT]</code> OpenAI orchestration table: "<strong>Agents as tools</strong> — A manager agent keeps control of
+  the conversation and calls specialist agents through <code>Agent.as_tool()</code>"; "<strong>Handoffs</strong> — A
+  triage agent routes the conversation to a specialist, and that specialist becomes the active
+  agent for the rest of the turn." Guidance: "Use <strong>agents as tools</strong> when a specialist should
+  help with a bounded subtask but should not take over the user-facing conversation."
+  (<a href="https://openai.github.io/openai-agents-python/multi_agent/">https://openai.github.io/openai-agents-python/multi_agent/</a>)</li>
+<li><code>[FACT]</code> Google ADK: "structuring [agents] as a single, monolithic agent can become challenging
+  to develop, evaluate, and maintain"; workflows give "Predictability", "Reliability" and
+  "Structure"; types include graph, dynamic, collaborative ("a single agent to act in a dynamic
+  coordinator role"), sequential/loop/parallel templates, and "<strong>Experimental: Agent Routing</strong>
+  ... allows you to select between multiple agents at runtime using router functions."
+  (<a href="https://google.github.io/adk-docs/workflows/">https://google.github.io/adk-docs/workflows/</a>)</li>
+<li><code>[FACT]</code> A2A: "The A2A protocol is an open standard for communication between AI agents...
+  whatever framework or vendor built them." Its example: "The AI assistant now acts as an
+  orchestrator. It gathers the results from every A2A-enabled agent and presents a single,
+  complete travel plan in response to the user's prompt." (<a href="https://a2a-protocol.org/latest/topics/what-is-a2a/">https://a2a-protocol.org/latest/topics/what-is-a2a/</a>)</li>
+<li><code>[INFERENCE]</code> The thesis' "home agent orchestrates them; user talks only to the home agent" is
+  almost exactly OpenAI's <em>manager/triage agent</em> pattern plus A2A's orchestrator example. The
+  difference is the <strong>unit of specialization</strong>: vendors specialize by <em>task/domain</em> (billing,
+  refunds, flight booking), whereas the thesis specializes by <em>repository</em>. We found no source
+  endorsing repo boundaries as the right specialization axis.</li>
+</ul>
+<h3 id="23-protocol-boundaries-mcp-is-not-a2a-and-neither-is-an-org-chart">2.3 Protocol boundaries: MCP is not A2A, and neither is an org chart<a class="headerlink" href="#23-protocol-boundaries-mcp-is-not-a2a-and-neither-is-an-org-chart" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>[FACT]</code> MCP: "MCP focuses solely on the protocol for context exchange—it does not dictate
+  how AI applications use LLMs or manage the provided context"; "MCP follows a client-server
+  architecture where an MCP host ... establishes connections to one or more MCP servers"; three
+  server primitives — "Tools", "Resources", "Prompts". "Clients that federate many servers can
+  use progressive tool discovery rather than loading every tool upfront."
+  (<a href="https://modelcontextprotocol.io/docs/concepts/architecture">https://modelcontextprotocol.io/docs/concepts/architecture</a>)</li>
+<li><code>[FACT]</code> A2A: "A2A crosses the boundary between agents; MCP stays within one agent, connecting
+  it to APIs and enterprise applications." "Wrapping [agents] as tools ... is inefficient ...
+  A2A exposes agents as they are, with no wrapping." "Opaque Execution: Agents collaborate
+  without exposing their internal logic, memory, or proprietary tools."
+  (<a href="https://a2a-protocol.org/latest/topics/what-is-a2a/">https://a2a-protocol.org/latest/topics/what-is-a2a/</a>)</li>
+<li><code>[INFERENCE]</code> A repo exposes <strong>tools and context</strong> (MCP-shaped) more naturally than it exposes
+  a negotiable peer agent (A2A-shaped). If each repo agent must be a peer that can clarify and
+  negotiate, MCP alone will not carry it; if it only needs to expose <code>verify_repo</code>-style
+  operations, MCP/tool-style federation is sufficient and much cheaper. The thesis does not
+  choose between these, which is a design decision, not a fact.</li>
+</ul>
+<h3 id="24-safety-trust-and-verification-boundaries-vendors-actually-require">2.4 Safety, trust and verification boundaries vendors actually require<a class="headerlink" href="#24-safety-trust-and-verification-boundaries-vendors-actually-require" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>[FACT]</code> Agentic Workflows: "Agents run in firewalled containers with read-only tokens by
+  default. Write actions are limited to declared 'safe outputs' that you have defined, and
+  checked by agentic threat detection." "Secrets stay outside the agent runtime"; "Threat
+  detection: Proposed outputs are scanned... before write actions are applied"; "Role-based
+  access"; "default cap is 1,000 AIC per run"; "<code>max-ai-credits</code> ... to cap inference usage."
+  (URL in §2.1.)</li>
+<li><code>[FACT]</code> Copilot automations: "Selecting tools is the main way you control the scope of an
+  automation"; "automations ignore GitHub events triggered by users who don't have write access
+  to the repository by default. This helps prevent untrusted users from causing Copilot to take
+  action"; "GitHub Actions workflows don't run on a pull request until a user with write access
+  approves them"; "If your repository requires at least one pull request approval, an additional
+  approval is required by default for pull requests created by a shared automation."
+  (URL in §2.1.)</li>
+<li><code>[FACT]</code> Copilot in the cloud: "Without write access to a repository, your Copilot session is
+  read-only"; "Copilot can only work on one branch at a time and can open one pull request per
+  task"; "Each Copilot session that runs on GitHub Actions has a maximum execution time of 59
+  minutes. This limit cannot be extended or bypassed"; "A ruleset or branch protection rule can
+  prevent Copilot from creating or updating pull requests"; "Copilot can produce incorrect or
+  suboptimal code, including code that contains security vulnerabilities. Review and test the
+  output before using it in production."
+  (<a href="https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent">https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent</a>)</li>
+<li><code>[FACT]</code> Claude Code subagents: <code>tools</code>/<code>disallowedTools</code> allow/deny lists, <code>permissionMode</code>,
+  per-subagent <code>mcpServers</code>, <code>maxTurns</code>, <code>isolation: worktree</code>, and "Claude Code also checks the
+  command itself" to block redirects into the main checkout. (URL in §2.2.)</li>
+<li><code>[FACT]</code> OpenAI handoffs: "Nested handoff history changes how the transcript is represented;
+  it does not redact sensitive data. Tool-call arguments and tool outputs can remain in the
+  generated assistant summary... Treat the receiving agent and its model provider as recipients
+  of the forwarded history." (URL in §2.2.)</li>
+<li><code>[FACT]</code> Our earlier grounding recorded vendor convergence on "read-only planning → written
+  definition of done → bounded execution in a sandbox/worktree → machine-checkable gate → PR →
+  protected-branch human approval" (<code>SOFTWARE_FACTORY_GROUNDING.md</code> §4.4).</li>
+<li><code>[INFERENCE]</code> Every safety control above is <strong>per session/run/repo</strong>, enforced by the runtime
+  and the host (Actions, sandbox, branch protection) — not by the repository's prose. A
+  "repo-as-agent" design that trusts the repo's own <code>AGENTS.md</code> to enforce privilege is
+  inverted; the host must enforce least privilege and the repo must only declare intent.</li>
+</ul>
+<hr />
+<h2 id="3-our-current-achieved-state-in-facts">3. Our current achieved state, in facts<a class="headerlink" href="#3-our-current-achieved-state-in-facts" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Area</th>
+<th style="text-align: left;">Achieved state</th>
+<th style="text-align: left;">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Home repo</td>
+<td style="text-align: left;">Map of other repos, shared skills, shared standards and gates. Guidance: "Start sessions here when work may span repositories; each repository remains the source of truth for its code."</td>
+<td style="text-align: left;"><code>/mnt/storage/projects/magitech/agents-home/AGENTS.md</code>; <code>README.md</code>; <code>docs/WORKFLOWS.md</code>; <code>CODING_STANDARDS.md</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">CI in home repo</td>
+<td style="text-align: left;">One workflow, <code>CI</code>, triggered only on <code>push</code>/<code>pull_request</code> to <code>main</code>, with <code>contents: read</code>, validating skills and linting workflows. No issue/label/schedule agent trigger.</td>
+<td style="text-align: left;"><code>/mnt/storage/projects/magitech/agents-home/.github/workflows/ci.yml</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Harness</td>
+<td style="text-align: left;">"Every capability is an anima Service mounted by ... <code>AGENT_SERVICES</code>"; "the core loop and all 15 tools" (including <code>load_skill</code>, <code>add_repo</code>, <code>verify_repo</code>, <code>run_command</code>, <code>web_search</code>).</td>
+<td style="text-align: left;"><code>/mnt/storage/projects/magitech/home-swe-home/AGENTS.md</code>, <code>README.md</code>, <code>DESIGN.md</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Home-first behavior</td>
+<td style="text-align: left;">Home resolved from config → env → walk-up; "Multi-repo work is map-driven ... missing repos are cloned as siblings only after confirmation; map edits go through a PR; each target repo's <code>AGENTS.md</code> is layered into the session; each affected repo's own checks must pass before the task is done."</td>
+<td style="text-align: left;"><code>home-swe-home/DESIGN.md</code> ("Home-first agent architecture")</td>
+</tr>
+<tr>
+<td style="text-align: left;">Sub-agents</td>
+<td style="text-align: left;">Explicitly deferred: "Execution uses one context initially — no sub-agents until evidence demands isolation." A grep across <code>home-swe-home/src</code> found no sub-agent/handoff code; the only "orchestrator" mention is a comment that <code>improve.py</code> is "a library for an external orchestrator."</td>
+<td style="text-align: left;"><code>home-swe-home/DESIGN.md</code>; local grep, 2026-11-19</td>
+</tr>
+<tr>
+<td style="text-align: left;">Sandbox</td>
+<td style="text-align: left;">"Shell commands run unsandboxed on the host by default. Pass <code>--sandbox</code> ... to run them inside an isolated Docker container." Sandbox is fail-closed when enabled and Docker is unavailable.</td>
+<td style="text-align: left;"><code>home-swe-home/README.md</code>, <code>DESIGN.md</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Improvement loop</td>
+<td style="text-align: left;">A/B eval over <code>HARD_TASKS</code>; "No harness candidate has produced a reproducible general-capability gain; the only positive result was a synthetic canary whose answer was encoded in the candidate prompt. No candidate was adopted." One 3-trial run was 34/36 NVIDIA 429s.</td>
+<td style="text-align: left;"><code>home-swe-home/DESIGN.md</code>; field note <code>2026-11-19-magecode-native-home-agent.md</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Pattern repo</td>
+<td style="text-align: left;">Descriptive only: "These are descriptive statements about one workspace, not requirements for other users... Nothing here is a protocol or certification." Claims C1–C9 are "Pilot observation." "Status: incubation. This repository is exploratory and non-normative." "Not a protocol or conformance target."</td>
+<td style="text-align: left;"><code>agents-home-pattern/CONFORMANCE.md</code>, <code>README.md</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Harness evidence</td>
+<td style="text-align: left;">Only OpenCode, Antigravity, Magecode; "A cell holds the strongest recorded claim, not a capability estimate. 'Open question' means no field note recorded the behaviour; it is not a claim that the harness cannot do it." Several cells (Antigravity pointer resolution/cross-repo; Magecode skill loading) are open.</td>
+<td style="text-align: left;"><code>agents-home-pattern/docs/harness-matrix.md</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Other repo agents</td>
+<td style="text-align: left;">None exist. No autonomous issue→PR loop: the only home-repo workflow is plain CI, and no <code>ready-for-agent</code> trigger was found in local <code>.github</code> files.</td>
+<td style="text-align: left;">Local inspection/grep, 2026-11-19; <code>SOFTWARE_FACTORY_GROUNDING.md</code> §6</td>
+</tr>
+</tbody>
+</table>
+<p><code>[FACT]</code> The pattern repo's own open question: "What repeated independent implementations would
+demonstrate that this is a protocol-worthy pattern rather than a useful convention?"
+(<code>agents-home-pattern/docs/open-questions.md</code>). <code>[FACT]</code> A field note states: "The claim that
+home-first is beneficial is a design inference, not a controlled user study."
+(<code>docs/field-notes/2026-11-19-magecode-native-home-agent.md</code>).</p>
+<hr />
+<h2 id="4-verdict-useful-north-star-and-premature-leap">4. Verdict: useful north star <strong>and</strong> premature leap<a class="headerlink" href="#4-verdict-useful-north-star-and-premature-leap" title="Permanent link">&para;</a></h2>
+<p><code>[INFERENCE]</code> <strong>Both, and the two verdicts apply to different layers.</strong> As a <em>steering
+heuristic</em> ("start from the home; keep per-repo truth; make one conversational front door;
+specialize by domain") the thesis is well aligned with current vendor patterns and with our own
+pilots. As a <em>fleet architecture</em> ("one autonomous specialized agent per repo, orchestrated by a
+home/org agent") it is premature: we have one working harness, no second repo agent, no
+delegation protocol, no autonomous issue→PR loop, and no measured benefit.</p>
+<h3 id="41-supported-by-evidence-today">4.1 Supported by evidence today<a class="headerlink" href="#41-supported-by-evidence-today" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>[INFERENCE]</code> repo-as-state: directly supported (§1, §3). Each repo owns code, history, issues
+  and checks; the home owns steering and navigation.</li>
+<li><code>[INFERENCE]</code> repo-as-agent in the weak sense: GitHub ships repo-committed natural-language
+  agent automations running on repo events (§2.1). This is the closest literal instance of the
+  slogan and it is real.</li>
+<li><code>[INFERENCE]</code> orchestrator + single front door: standard, documented patterns (§2.2) —
+  triage/manager agent, <code>Agent.as_tool()</code> vs handoffs, ADK coordinator, A2A orchestrator.</li>
+<li><code>[INFERENCE]</code> our home harness implements a <em>single</em> version of the front door: one session that
+  resolves the home, layers each repo's <code>AGENTS.md</code>, clones on confirmation and runs per-repo
+  checks (<code>DESIGN.md</code>).</li>
+</ul>
+<h3 id="42-design-hypotheses-plausible-not-yet-evidenced-by-us">4.2 Design hypotheses (plausible, not yet evidenced by us)<a class="headerlink" href="#42-design-hypotheses-plausible-not-yet-evidenced-by-us" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>[INFERENCE]</code> <strong>Repo boundaries are the right specialization axis.</strong> Vendors specialize by
+  task; our evidence does not show repo-scoped agents outperforming task-scoped ones. The
+  cross-repo work-phase pilot did show a single session using multiple repos and a shared skill,
+  which is evidence <em>for</em> the home session, not for per-repo agents.</li>
+<li><code>[INFERENCE]</code> <strong>A home/org agent can reliably route work to child agents</strong> with enough context
+  and without leaking credentials. OpenAI's docs explicitly warn that handoff history "does not
+  redact sensitive data" (§2.4), which makes "single front door + many repositories" a real
+  trust-boundary problem, not just a routing problem.</li>
+<li><code>[INFERENCE]</code> <strong>Per-repo agents reduce context cost.</strong> Claude Code's subagent rationale is
+  context preservation ("returns only the summary"), but our harness has "no sub-agents until
+  evidence demands isolation" and its measured improvement work found no adoptable gain. There is
+  no local measurement that the fleet shape helps.</li>
+<li><code>[INFERENCE]</code> <strong>A2A-style peer agents are needed between repo agents.</strong> Not established: MCP
+  tool-style federation may suffice. Choosing A2A now would be protocol-first, need-first later.</li>
+</ul>
+<h3 id="43-speculative-marketing-flavoured">4.3 Speculative / marketing-flavoured<a class="headerlink" href="#43-speculative-marketing-flavoured" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>[INFERENCE]</code> "The repo is the agent and the agent is the repo" as identity, not metaphor. No
+  primary source makes this claim; it compresses a runtime, a session and credentials into a
+  git checkout.</li>
+<li><code>[INFERENCE]</code> "Each repo has a specialized agent" as an inevitable end state. This is an
+  extrapolation from general "specialized agents are good" advice (§2.2) to a specific
+  organizational boundary; vendors do not endorse that boundary.</li>
+<li><code>[INFERENCE]</code> Claiming the architecture is industry-validated. Our earlier report already
+  recorded a coverage gap: "no independent primary source was found that endorses the combined
+  'home repo + GitHub control plane + autonomous factory' design." The sources here validate the
+  <em>primitives</em> (repo-committed workflows, handoffs, coordinators, A2A, safe outputs), not the
+  <em>combination</em>.</li>
+</ul>
+<hr />
+<h2 id="5-staged-adoption-recommendation">5. Staged adoption recommendation<a class="headerlink" href="#5-staged-adoption-recommendation" title="Permanent link">&para;</a></h2>
+<h3 id="build-now-cheap-reversible-evidence-generating">Build now (cheap, reversible, evidence-generating)<a class="headerlink" href="#build-now-cheap-reversible-evidence-generating" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Keep the front door single, but keep execution single-context.</strong> Continue using the one home
+   session; do not add sub-agents or a fleet. This matches <code>DESIGN.md</code>'s explicit stance and
+   Claude Code's own advice that subagents are for when a side task "would flood your main
+   conversation" (<a href="https://code.claude.com/docs/en/subagents">https://code.claude.com/docs/en/subagents</a>).</li>
+<li><strong>Close the one-repo loop first:</strong> one <code>ready-for-agent</code> issue → one bounded session in a
+   worktree → one PR → one required check → human approval. GitHub Agentic Workflows and Copilot
+   automations both document exactly this shape with read-only defaults and safe outputs (§2.1,
+   §2.4); our own earlier grounding recommends the narrowest loop first.</li>
+<li><strong>Make repo-scoped automation explicit and versioned if adopted.</strong> Prefer GitHub Agentic
+   Workflows (committed <code>.md</code> + compiled <code>.lock.yml</code>, frontmatter guardrails) over unversioned
+   Copilot automations when we want reviewable, PR-managed agent definitions — the latter are
+   "not committed to Git" (§2.1).</li>
+<li><strong>Enforce least privilege at the host:</strong> read-only tokens by default, declared safe outputs,
+   firewalled execution, secrets outside the agent runtime, spend caps — all documented defaults
+   in §2.4. For our harness specifically, flip the default away from "shell commands run
+   unsandboxed on the host" for any unattended run.</li>
+<li><strong>Instrument before claiming improvement.</strong> Base every adoption decision on the harness A/B
+   method already in <code>DESIGN.md</code>; record failures and refusals honestly, as the pattern repo's
+   evidence labels require.</li>
+<li><strong>File the fleet idea as a labelled <em>Hypothesis</em></strong> in <code>agents-home-pattern</code> with a <code>Done when</code>
+   and a <code>Reproduce</code> block, per that repo's workflow — not as a standard or roadmap commitment.</li>
+</ol>
+<h3 id="later-only-after-the-prerequisites-in-6">Later (only after the prerequisites in §6)<a class="headerlink" href="#later-only-after-the-prerequisites-in-6" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Add a second specialized agent</strong> (task-scoped first, e.g. a read-only reviewer) and measure
+   whether routing reduces context or error rate versus one context. Specialize by <em>task</em>, not
+   by repo, until a repo-boundary hypothesis is tested.</li>
+<li><strong>Choose an inter-agent contract deliberately:</strong> tool-style (<code>Agent.as_tool()</code> / MCP-shaped
+   operations) for bounded subtasks; handoffs only when routing itself is the workflow; A2A only
+   if genuine cross-boundary, opaque, multi-turn negotiation is required (§2.1–2.3).</li>
+<li><strong>Introduce an org/home orchestrator</strong> only when there are at least two real child agents and
+   an observed routing problem. Use code orchestration for deterministic parts (OpenAI's "more
+   deterministic and predictable, in terms of speed, cost and performance") and LLM routing for
+   the open-ended parts.</li>
+<li><strong>Revisit per-repo agents</strong> only with multi-user evidence and a measured failure mode that
+    repo-scoped identity solves.</li>
+</ol>
+<h3 id="what-would-falsify-the-idea">What would falsify the idea<a class="headerlink" href="#what-would-falsify-the-idea" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>[INFERENCE]</code> The fleet adds no measurable gain over one home session on a fixed task suite
+  (our harness already refuses adoptions without a reproducible gain).</li>
+<li><code>[INFERENCE]</code> Context/cost per task rises faster than quality improves — Claude Code warns that
+  subagent descriptions consume context and shows a 15,000-token warning threshold (§2.2).</li>
+<li><code>[INFERENCE]</code> Handoff history leaks secrets across repo boundaries, or one repo's untrusted
+  issue content triggers writes in another; vendors' "does not redact" and "ignore untrusted
+  events by default" controls exist precisely because this risk is real (§2.4).</li>
+<li><code>[INFERENCE]</code> Repo map drift or private-repo access makes "one agent per repo" unmaintainable —
+  our own drift-check and private-access limitations are already recorded (CONFORMANCE C2; field
+  note limitations).</li>
+<li><code>[INFERENCE]</code> Required checks and small-batch discipline degrade as autonomous PR volume rises
+  — the 2024 DORA finding warns about exactly this (<code>SOFTWARE_FACTORY_GROUNDING.md</code> §3.2).</li>
+</ul>
+<h3 id="required-safety-trust-boundaries">Required safety / trust boundaries<a class="headerlink" href="#required-safety-trust-boundaries" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Least privilege: read-only by default; explicit tool allowlists; declared safe outputs; scoped
+  MCP servers; one branch and one PR per task (§2.4).</li>
+<li>Sandbox: firewalled execution, opt-in Docker sandbox, fail-closed, spend/turn/time caps
+  (<code>max-ai-credits</code>, <code>maxTurns</code>, 59-minute Actions limit) (§2.4).</li>
+<li>PR gates: protected branches, required unique-name status checks, "do not allow bypassing"
+  where agents get write access (<code>SOFTWARE_FACTORY_GROUNDING.md</code> §2.3, §6).</li>
+<li>Human approval: a person approves plan → merge; shared automations need an extra approval by
+  default; "Review and test the output before using it in production" (§2.4).</li>
+<li>Audit: transparent sessions/logs, recorded prompts and tool use, evidence notes with date,
+  label, status and limitations; treat an agent's own summary as not independent proof
+  (pattern repo <code>README.md</code>, field-note headers).</li>
+<li>Context hygiene: explicit handoff <code>input_filter</code>/redaction rather than assuming delegation
+  sanitizes history (§2.4).</li>
+</ul>
+<hr />
+<h2 id="6-cart-before-the-horse-missing-prerequisites">6. "Cart before the horse": missing prerequisites<a class="headerlink" href="#6-cart-before-the-horse-missing-prerequisites" title="Permanent link">&para;</a></h2>
+<p><code>[INFERENCE]</code> A multi-agent fleet only matters after these exist; none is complete locally:</p>
+<ol>
+<li><strong>A proven single-agent loop with a real PR gate.</strong> Today: bounded session + per-repo checks
+   exist, but no issue→PR trigger and no measured end-to-end success rate
+   (<code>ci.yml</code>, <code>DESIGN.md</code>, §3).</li>
+<li><strong>A trustworthy verification signal.</strong> The improvement suite was at ceiling / confounded by
+   bad checkers and provider 429s; "no harness candidate has produced a reproducible general-
+   capability gain" (<code>DESIGN.md</code>, field note). Routing decisions need a signal that discriminates.</li>
+<li><strong>A delegation contract with context and trust rules.</strong> Nothing in <code>home-swe-home/src</code> defines
+   sub-agents, handoffs or a message protocol (local grep, §3).</li>
+<li><strong>Identity and permission model per repo.</strong> Who is the child agent, what token does it use,
+   and what can it write? Vendors make this explicit (scoped automations, per-subagent tools,
+   safe outputs); we have only a repo map and a confirmation prompt.</li>
+<li><strong>Cost/latency budget.</strong> No measured per-task cost or token budget for a fleet; Claude Code's
+   description-token warning and GitHub's <code>max-ai-credits</code> cap are reminders that routing is not
+   free (§2.2, §2.4).</li>
+<li><strong>Cross-repo PR mechanics.</strong> A child agent that edits repo B from a home session must produce
+   reviewable changes in repo B with B's checks passing; our harness does <code>verify_repo</code>, but no
+   fleet has done this repeatedly.</li>
+<li><strong>Map health over time.</strong> Drift is "reported read-only rather than silently repaired"
+   (CONFORMANCE C2) and private access gates collaborators (field-note limitations); a fleet
+   multiplies these maintenance costs.</li>
+<li><strong>Independent/multi-user validation.</strong> Pattern claims are explicitly one workspace, one user,
+   three harnesses, with open cells (<code>CONFORMANCE.md</code>, <code>harness-matrix.md</code>); the pattern repo asks
+   what repeated implementations would make it protocol-worthy (<code>open-questions.md</code>).</li>
+<li><strong>A reason to specialize by repo rather than by task.</strong> Not evidenced (§4.2).</li>
+</ol>
+<p><code>[INFERENCE]</code> In short: <strong>repo-as-state is done; repo-as-agent is partially done in one harness;
+agent-per-repo and the orchestrating home agent are not started.</strong> Building the fleet now would
+be cart before horse — but the phrase is still useful as a north star because it points at the
+three real gaps: delegation, trust boundaries, and measured verification.</p>
+<hr />
+<h2 id="7-unresolved-questions">7. Unresolved questions<a class="headerlink" href="#7-unresolved-questions" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Does any primary source endorse <strong>repository boundaries</strong> as the agent-specialization axis, or
+  is that purely our extrapolation from task-specialization advice? (§2.2, §4.2)</li>
+<li>Is "repo-as-agent" best implemented as committed GitHub Agentic Workflows (versioned,
+  frontmatter-guardrailed) or as a persistent service with identity (neither of which vendors
+  currently ship per repo)? (§2.1)</li>
+<li>Which inter-agent contract is right for us — tool-style/MCP, handoffs, or A2A — and at what
+  threshold does each become worth its cost? (§2.3, §5.8)</li>
+<li>Can a single front door safely forward context across repos without leaking secrets, given
+  that handoff history is explicitly not redacting? (§2.4)</li>
+<li>What is the smallest measurable task suite that could show a fleet beating one context? Our
+  current suite was confounded by ceiling effects and provider 429s. (§3, §6.2)</li>
+<li>Would a second repo agent be task-scoped (reviewer) or repo-scoped, and what evidence would
+  decide? (§6.9)</li>
+<li>Does the "publishable-minimum gate" for mapping new repos scale to a fleet, or does it become a
+  bottleneck? (<code>2026-11-cross-repo-work-phase.md</code>)</li>
+<li>Would making the first factory loop autonomous change the DORA stability/rework picture, and
+  what baseline do we compare against? (<code>SOFTWARE_FACTORY_GROUNDING.md</code> §3.2)</li>
+<li>Research-coverage gap: no source found that validates the <em>combined</em> home-repo + per-repo-agent</li>
+<li>orchestrator architecture end to end; only its primitives are validated.</li>
+</ul>
+<hr />
+<h2 id="source-index-all-fetched-2026-11-19">Source index (all fetched 2026-11-19)<a class="headerlink" href="#source-index-all-fetched-2026-11-19" title="Permanent link">&para;</a></h2>
+<p>Primary web sources:</p>
+<ul>
+<li><a href="https://code.claude.com/docs/en/subagents">https://code.claude.com/docs/en/subagents</a></li>
+<li><a href="https://modelcontextprotocol.io/docs/concepts/architecture">https://modelcontextprotocol.io/docs/concepts/architecture</a></li>
+<li><a href="https://openai.github.io/openai-agents-python/handoffs/">https://openai.github.io/openai-agents-python/handoffs/</a></li>
+<li><a href="https://openai.github.io/openai-agents-python/multi_agent/">https://openai.github.io/openai-agents-python/multi_agent/</a></li>
+<li><a href="https://developers.openai.com/codex/cloud/">https://developers.openai.com/codex/cloud/</a></li>
+<li><a href="https://google.github.io/adk-docs/workflows/">https://google.github.io/adk-docs/workflows/</a></li>
+<li><a href="https://a2a-protocol.org/latest/topics/what-is-a2a/">https://a2a-protocol.org/latest/topics/what-is-a2a/</a></li>
+<li><a href="https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows">https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows</a></li>
+<li><a href="https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations">https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations</a></li>
+<li><a href="https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent">https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent</a></li>
+<li><a href="https://www.aihero.dev/the-home-repo-pattern">https://www.aihero.dev/the-home-repo-pattern</a> (same publisher as the "software factory" definition; not independent corroboration)</li>
+</ul>
+<p>Local sources:</p>
+<ul>
+<li><code>/mnt/storage/projects/magitech/agents-home/AGENTS.md</code>, <code>README.md</code>, <code>docs/WORKFLOWS.md</code>,
+  <code>CODING_STANDARDS.md</code>, <code>.github/workflows/ci.yml</code></li>
+<li><code>/mnt/storage/projects/magitech/agents-home/docs/research/SOFTWARE_FACTORY_GROUNDING.md</code></li>
+<li><code>/mnt/storage/projects/magitech/home-swe-home/AGENTS.md</code>, <code>README.md</code>, <code>DESIGN.md</code></li>
+<li><code>/mnt/storage/projects/magitech/agents-home-pattern/README.md</code>, <code>CONFORMANCE.md</code>,
+  <code>docs/harness-matrix.md</code>, <code>docs/open-questions.md</code>, <code>docs/WORKFLOW.md</code>,
+  <code>docs/field-notes/2026-11-19-magecode-native-home-agent.md</code>,
+  <code>docs/field-notes/2026-11-cross-repo-work-phase.md</code></li>
+<li>Local greps of <code>home-swe-home/src</code> and <code>agents-home/.github</code> (2026-11-19)</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "navigation.expand", "navigation.sections", "navigation.top", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
