@@ -51,4 +51,24 @@ CI run), then close it. An issue closed without a proof comment is unfinished.
 If the pilot fails to establish the claim, close it with the negative result
 recorded — a negative result is evidence too.
 
+## 6. Docs site
+
+The published site renders `README.md`, `CONFORMANCE.md`, `GLOSSARY.md` and
+everything under `docs/`. The three root files stay canonical for the evidence
+gate; a MkDocs hook exposes them as pages and normalizes their repo-root links
+into docs-root links, so there are no duplicate copies to drift.
+
+Verify locally before opening a PR:
+
+```sh
+python3 scripts/check_evidence.py
+uv sync --only-dev --frozen
+uv run mkdocs build --strict
+```
+
+The **Docs** workflow runs the same strict build on every PR and publishes to
+GitHub Pages on `main`. Every new page needs a `nav` entry in `mkdocs.yml`: an
+unlisted page fails the strict build. Fix the link or the nav entry rather than
+lowering the gate.
+
 ## Unresolved questions: none.

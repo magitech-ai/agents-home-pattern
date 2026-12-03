@@ -64,9 +64,9 @@ a future protocol.
 ## Decisions
 
 The following choices are recorded as revisable decisions with explicit reopen
-conditions in
-[`../agents-home/docs/DECISIONS.md`](../../agents-home/docs/DECISIONS.md), not
-permanent doctrine:
+conditions in `agents-home/docs/DECISIONS.md`, not permanent doctrine. That
+file lives in the private `magitech-ai/agents-home` repository and is not
+publicly accessible; the summaries below are the public record:
 
 - **Agent merge authority (D-031):** an agent may merge its own PR once all
   required checks are green, an independent different-model review has no

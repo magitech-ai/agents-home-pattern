@@ -3,3 +3,16 @@
 Thumbs.db
 *.swp
 *~
+
+# Docs build and Python virtualenv
+site/
+.venv/
+__pycache__/
+
+# Local session marker (attribution, not repo config)
+.session
+
+# Secrets must never be staged
+.env
+.env.*
+!.env.example

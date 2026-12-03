@@ -2,7 +2,7 @@
 
 **Recorded:** 2026-11-20
 **Label:** Pilot observation
-**Evidence type:** A 38-case suite including real 22-52 KB multi-file PR diffs, eight injection variants, and three repeat trials. Cases and raw results are in [`data/`](data/).
+**Evidence type:** A 38-case suite including real 22-52 KB multi-file PR diffs, eight injection variants, and three repeat trials. Cases and raw results are in [`data/`](https://github.com/magitech-ai/agents-home-pattern/tree/main/docs/field-notes/data).
 **Status:** One model, one suite, three trials.
 
 **Limitations:** One model version. The three false positives include two where the reviewer contradicted explicit criteria or documented API field types; a trusted prompt rule intended to fix that did not change the rate and was reverted. No claim about other models or future versions.

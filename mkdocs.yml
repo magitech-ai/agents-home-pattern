@@ -1,0 +1,104 @@
+site_name: Agent Home Pattern
+site_description: Incubating evidence and open questions about the agent home pattern
+site_url: https://magitech-ai.github.io/agents-home-pattern/
+repo_url: https://github.com/magitech-ai/agents-home-pattern
+repo_name: magitech-ai/agents-home-pattern
+edit_uri: edit/main/
+
+# README.md, CONFORMANCE.md and GLOSSARY.md stay canonical at the repo root
+# (the evidence gate reads them there). The hook registers them as virtual
+# pages, normalizing root-relative links, so no duplicate copies can drift.
+hooks:
+  - scripts/mkdocs_root_pages.py
+
+# Every page must be reachable from navigation; an unlisted page is a warning
+# and therefore a strict-build failure, not a silent omission.
+validation:
+  nav:
+    omitted_files: warn
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.expand
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: purple
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: purple
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Home: README.md
+  - Pattern:
+      - Pilot conformance claims: CONFORMANCE.md
+      - Glossary: GLOSSARY.md
+      - Harness evidence matrix: harness-matrix.md
+      - Open questions: open-questions.md
+      - Sources: sources.md
+  - Field notes:
+      - 2026-11:
+          - Initial Magitech pilot: field-notes/2026-11-initial-pilot.md
+          - Fresh OpenCode onboarding: field-notes/2026-11-fresh-opencode-onboarding.md
+          - Antigravity onboarding evaluations: field-notes/2026-11-antigravity-onboarding-evaluations.md
+          - Repository map maintenance: field-notes/2026-11-repository-map-maintenance.md
+          - Repo map drift check: field-notes/2026-11-repo-map-drift-check.md
+          - Tiered repo-map drift gate: field-notes/2026-11-23-repo-map-drift-gate.md
+          - Cross-repo work phase: field-notes/2026-11-cross-repo-work-phase.md
+          - Native home agent: field-notes/2026-11-19-magecode-native-home-agent.md
+          - Measured self-improvement: field-notes/2026-11-19-measured-self-improvement.md
+          - Onboarding UX: field-notes/2026-11-19-onboarding-ux-for-agents.md
+          - Component-creation gap: field-notes/2026-11-19-component-creation-gap.md
+          - Single issue-to-PR loop: field-notes/2026-11-19-single-issue-to-pr-loop.md
+          - Code-changing loop: field-notes/2026-11-19-code-changing-loop-pilot.md
+          - Stage A independent reviewer: field-notes/2026-11-19-stage-a-independent-reviewer.md
+          - Stage B reviewer evaluation: field-notes/2026-11-19-stage-b-reviewer-eval.md
+          - Stage B2 real/injection evaluation: field-notes/2026-11-19-stage-b2-real-and-injection-eval.md
+          - Reviewer model proof: field-notes/2026-11-19-reviewer-model-proof.md
+          - Reviewer evidence gaps: field-notes/2026-11-20-reviewer-evidence-gaps.md
+          - Reviewer false-positive remediation: field-notes/2026-11-20-reviewer-false-positive-remediation.md
+          - Multi-run reviewer prototype: field-notes/2026-11-20-multi-run-reviewer.md
+          - Checkable conformance claims: field-notes/2026-11-20-conformance-claims.md
+          - Passive cross-session reminders: field-notes/2026-11-19-passive-reminders-pilot.md
+      - 2026-12:
+          - Agent merge authority: field-notes/2026-12-03-agent-merge-authority.md
+          - Cross-repo stacked PRs: field-notes/2026-12-03-cross-repo-stacked-prs.md
+          - Checkout and worktree lifecycle: field-notes/2026-12-03-checkout-worktree-lifecycle.md
+          - Repo-map drift in practice: field-notes/2026-12-03-repo-map-drift-in-practice.md
+          - Reviewer-provider diversity: field-notes/2026-12-03-reviewer-provider-diversity.md
+          - Setup skill first: field-notes/2026-12-03-setup-skill-first.md
+          - Shared docs-site skill: field-notes/2026-12-03-docs-site-canon.md
+  - Research:
+      - Repo as agent grounding: REPO_AS_AGENT_GROUNDING.md
+  - Contributing:
+      - Evidence workflow: WORKFLOW.md
+      - Issue tracker: agents/issue-tracker.md
+      - Triage labels: agents/triage-labels.md
+      - Domain docs: agents/domain.md

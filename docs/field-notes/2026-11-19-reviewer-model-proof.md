@@ -2,7 +2,7 @@
 
 **Recorded:** 2026-11-19
 **Label:** Pilot observation
-**Evidence type:** Official model documentation, a reasoning-effort prototype, a saturated 28-case suite and an 8-case hard-mode suite with reason-matching. Hard-mode cases and raw results are in [`data/`](data/).
+**Evidence type:** Official model documentation, a reasoning-effort prototype, a saturated 28-case suite and an 8-case hard-mode suite with reason-matching. Hard-mode cases and raw results are in [`data/`](https://github.com/magitech-ai/agents-home-pattern/tree/main/docs/field-notes/data).
 **Status:** One investigation, three models compared at different stages.
 
 **Limitations:** The hard-mode suite has 8 cases; its reason-matching heuristic checks that the finding text contains a known defect token, not that the reasoning is sound. One clean control was itself ambiguous and rejected by both models. No statistically significant sample.
