@@ -31,3 +31,9 @@ claim a harness that has no field note.
 The Magitech skill collection itself is maintained in the separate
 [`agents-home`](https://github.com/magitech-ai/agents-home) repository. This
 repository tracks what can be learned from that and other pilots.
+
+## Agent skills
+
+- **Issue tracker** — GitHub Issues via `gh` CLI. See `docs/agents/issue-tracker.md`.
+- **Triage labels** — Five canonical roles mapped to label strings. See `docs/agents/triage-labels.md`.
+- **Domain docs** — `GLOSSARY.md` at root, `docs/adr/` for decisions (created lazily). See `docs/agents/domain.md`.
