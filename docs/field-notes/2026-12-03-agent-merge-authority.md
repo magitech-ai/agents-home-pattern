@@ -12,7 +12,10 @@ model during the session (see the
 [provider-diversity](2026-12-03-reviewer-provider-diversity.md) note). "No
 post-merge regression" means none observed within the session's verification
 window (converged mains, green CI), not a longitudinal claim. Stage C
-auto-merge on checks alone remains blocked.
+auto-merge on checks alone remains blocked. The reviewer verdicts live in the
+session's delegate-thread record, not as GitHub reviews on the four PRs; on
+GitHub only the merges and the rework commits between review rounds are
+visible.
 **Reproduce:** `gh pr view 7 --repo magitech-ai/nicegui-ai --json state,mergeCommit`
 returns MERGED with `main` at `a6f89e2`; likewise `145` in
 `magitech-ai/agents-home` (`4f1bbf6`), `108` in `magitech-ai/mth-components`

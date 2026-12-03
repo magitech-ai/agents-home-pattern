@@ -70,9 +70,11 @@ permanent doctrine:
 
 - **Agent merge authority (D-031):** an agent may merge its own PR once all
   required checks are green, an independent different-model review has no
-  unresolved findings, branch protection is satisfied without override, and
-  the head SHA is re-verified at merge time; the gate fails closed on any
-  uncertainty, and Stage C auto-merge on checks alone stays blocked.
+  unresolved findings, branch protection is satisfied without bypass or
+  override, the head SHA is re-verified at merge time, and the change meets
+  Magitech standards (scoped diff, local gates run, no unrelated work, no
+  secrets, truthful PR body); the gate fails closed on any uncertainty, and
+  Stage C auto-merge on checks alone stays blocked.
 
 - **GitHub Discussions scope (D-003):** Discussions are scoped to
   `agents-home-pattern`, not enabled org-wide or on product repos by default.
