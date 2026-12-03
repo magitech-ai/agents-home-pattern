@@ -21,7 +21,10 @@ domain-doc layout the engineering skills assume had simply never been created.
 The user confirmed they had never run the setup skill in `agents-home` and
 asked that running it be made a hard ordering requirement. The workspace
 recorded it as law in `agents-home/AGENTS.md` and as decision D-034 in
-`agents-home/docs/DECISIONS.md`.
+`agents-home/docs/DECISIONS.md`. The same day the skill was made
+agent-invocable (its `disable-model-invocation` flag removed), so the
+requirement is self-executing: agents run the skill during onboarding and its
+confirm-before-write steps keep the user in control.
 
 **Why a hypothesis, not a standard:** one workspace, one incident. The claim
 that "skills fail noisily enough to force the setup ritual" is untested in
