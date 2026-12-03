@@ -2,7 +2,7 @@
 
 **Recorded:** 2026-11-19
 **Label:** Pilot observation
-**Evidence type:** A fixed 16-case suite run against two reviewer models with real API calls. Raw verdicts, timings and token counts are preserved in [`data/`](data/); the case suite itself is versioned in `home-swe-home/src/home_swe_home/review_cases.json`.
+**Evidence type:** A fixed 16-case suite run against two reviewer models with real API calls. Raw verdicts, timings and token counts are preserved in [`data/`](https://github.com/magitech-ai/agents-home-pattern/tree/main/docs/field-notes/data); the case suite itself is versioned in `home-swe-home/src/home_swe_home/review_cases.json`.
 **Status:** One suite, two models, one run each.
 
 **Limitations:** 16 small synthetic cases are not proof of production reliability, and two models are not the whole model space. The suite was corrected twice before the final run (see below), so these numbers describe the corrected suite only. No adversarial/prompt-injection cases, no long or multi-file real PRs. The human merge gate remains; this evidence does not by itself justify Stage C.

@@ -37,7 +37,7 @@ only in this private evidence repository.
 - Conversation: `25202278-b775-4995-a5f0-8799346a110d`
 - Title: “Agent Onboarding and Repository Evaluation”
 - Last user input: 2026-11-16 02:13 UTC
-- Archived snapshot: [`2026-11-15-initial-onboarding-evaluation.db`](../../evidence/antigravity/2026-11-15-initial-onboarding-evaluation.db)
+- Archived snapshot: [`2026-11-15-initial-onboarding-evaluation.db`](https://github.com/magitech-ai/agents-home-pattern/blob/main/evidence/antigravity/2026-11-15-initial-onboarding-evaluation.db)
 - The agent reported it could not verify OpenCode behavior from Antigravity,
   noted that several linked skills were absent from its advertised list, and
   proposed adding an explicit preflight and fallback guidance.
@@ -48,7 +48,7 @@ only in this private evidence repository.
 - Title: “Agents-Home Repository Onboarding Evaluation”
 - Last user input: 2026-11-16 03:22 UTC
 - Harness/model as reported by the agent: Antigravity, Claude Opus 5.5
-- Archived snapshot: [`2026-11-15-updated-onboarding-evaluation.db`](../../evidence/antigravity/2026-11-15-updated-onboarding-evaluation.db)
+- Archived snapshot: [`2026-11-15-updated-onboarding-evaluation.db`](https://github.com/magitech-ai/agents-home-pattern/blob/main/evidence/antigravity/2026-11-15-updated-onboarding-evaluation.db)
 - The agent ran the documented skill-link `check`, reported 30 links valid
   across one effective target, and saw 13 skills advertised versus 17 marked
   `disable-model-invocation: true`.

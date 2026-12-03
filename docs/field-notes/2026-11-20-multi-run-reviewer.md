@@ -2,7 +2,7 @@
 
 **Recorded:** 2026-11-20
 **Label:** Pilot observation
-**Evidence type:** Two full 38-case triage runs plus per-trial raw verdicts in [`data/`](data/).
+**Evidence type:** Two full 38-case triage runs plus per-trial raw verdicts in [`data/`](https://github.com/magitech-ai/agents-home-pattern/tree/main/docs/field-notes/data).
 **Status:** One model, two aggregation rules, one run each.
 
 **Limitations:** Single model version and one run per rule. A targeted 10-run check on one unstable defect is recorded in the raw data but is not a population estimate. The gate remains single-trial.

@@ -17,7 +17,7 @@
   changing files or installing anything; verify skill discovery and report
   onboarding gaps.
 - Session export:
-  [`2026-11-15-fresh-agent-onboarding.json`](../../evidence/opencode/2026-11-15-fresh-agent-onboarding.json).
+  [`2026-11-15-fresh-agent-onboarding.json`](https://github.com/magitech-ai/agents-home-pattern/blob/main/evidence/opencode/2026-11-15-fresh-agent-onboarding.json).
 
 ## Recorded outcome
 
@@ -78,7 +78,7 @@ See the subsequent changes in the
   guidance, run only the documented skill-link `check`, and compare with the
   earlier report.
 - Session export:
-  [`2026-11-15-fresh-agent-onboarding-follow-up.json`](../../evidence/opencode/2026-11-15-fresh-agent-onboarding-follow-up.json).
+  [`2026-11-15-fresh-agent-onboarding-follow-up.json`](https://github.com/magitech-ai/agents-home-pattern/blob/main/evidence/opencode/2026-11-15-fresh-agent-onboarding-follow-up.json).
 - The agent reported reading the repository and pattern documentation,
   installer, tests, CI workflow, collection validator, and earlier session
   export. It ran `uv run --no-project python scripts/sync_skills.py check`,

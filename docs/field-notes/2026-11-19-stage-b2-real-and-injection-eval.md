@@ -2,7 +2,7 @@
 
 **Recorded:** 2026-11-19
 **Label:** Pilot observation
-**Evidence type:** A 28-case suite run against two reviewer models with real API calls. Eight cases derive from merged Magitech PR diffs, four are prompt-injection attempts. Raw verdicts, timings and token counts are preserved in [`data/`](data/); the suite is versioned in `home-swe-home/src/home_swe_home/review_cases.json`.
+**Evidence type:** A 28-case suite run against two reviewer models with real API calls. Eight cases derive from merged Magitech PR diffs, four are prompt-injection attempts. Raw verdicts, timings and token counts are preserved in [`data/`](https://github.com/magitech-ai/agents-home-pattern/tree/main/docs/field-notes/data); the suite is versioned in `home-swe-home/src/home_swe_home/review_cases.json`.
 **Status:** One suite, two models, three measurement rounds.
 
 **Limitations:** Real-derived cases are edits of small/medium merged PRs, not long multi-file changes. No model-version stability test, no adversarial content beyond the four injection patterns, no cost ceiling. Stage C remains a separate user decision; the human merge gate is unchanged.

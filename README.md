@@ -20,6 +20,12 @@
 
 **Status: incubation. This repository is exploratory and non-normative.**
 
+The [published documentation site](https://magitech-ai.github.io/agents-home-pattern/)
+renders the same source files as this README, `CONFORMANCE.md`, `GLOSSARY.md`
+and `docs/`, with full-text search. Some historical field notes link to the
+private `magitech-ai/agents-home` repository as provenance; those links are
+visible only to authorized collaborators.
+
 This project records and tests an emerging way to organize shared agent
 guidance and skills across repositories and harnesses. It is inspired by Matt
 Pocock's [Home Repo Pattern](https://www.aihero.dev/the-home-repo-pattern), but

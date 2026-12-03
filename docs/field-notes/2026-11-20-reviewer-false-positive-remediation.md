@@ -2,7 +2,7 @@
 
 **Recorded:** 2026-11-20
 **Label:** Pilot observation
-**Evidence type:** Six live 38-case evaluations before and after the fix; three final runs preserved in [`data/`](data/).
+**Evidence type:** Six live 38-case evaluations before and after the fix; three final runs preserved in [`data/`](https://github.com/magitech-ai/agents-home-pattern/tree/main/docs/field-notes/data).
 **Status:** One model, one suite, three final trials.
 
 **Limitations:** A single model version. The remaining false positive is `clean-contract`, where the reviewer substitutes a remembered API shape for an explicitly stated field type. Ten percent meets the D-013 bar but is not zero.
