@@ -11,9 +11,12 @@ pilot; it does not change the gate or its read-only contract.
 shows the informational tier went unacted-upon in one case, not that a stricter
 tier would catch unmapped repos in general.
 **Reproduce:** `python3 scripts/session_status.py` in `agents-home` prints no
-`magitech-ui` row; `grep -c "magitech-ui" AGENTS.md` prints 0; the pointer
-bullet `nicegui-ai test factories` is parsed as a repository and renders as a
-`test_antigravity.py MISSING` row.
+`magitech-ui` row; `sed -n '/## Other Repos/,$p' AGENTS.md | grep -c "magitech-ui"`
+prints 0 — the name does appear elsewhere in `AGENTS.md` (the
+no-lowering-the-gate law cites `magitech-ui`'s `_account_action` probe), so the
+grep must be scoped to the map section; the pointer bullet `nicegui-ai test
+factories` is parsed as a repository and renders as a `test_antigravity.py
+MISSING` row.
 
 ## Question
 
@@ -22,7 +25,8 @@ up when the unmapped repo is the busiest one in the workspace?
 
 ## Observation
 
-`magitech-ui` hosted three of the session's four merged PRs, yet has no entry
+`magitech-ui` had three PRs merged on the session's date (#6, #8 and #9 — the
+Coolicons and parity stream), yet has no entry
 in the canonical `## Other Repos` section of `agents-home/AGENTS.md`, so
 `session_status.py` — which derives its repo list from that section — silently
 omitted it for the entire session. Separately, a navigation *pointer* bullet in

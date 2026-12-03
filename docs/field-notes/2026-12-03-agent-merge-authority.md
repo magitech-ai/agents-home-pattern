@@ -29,11 +29,12 @@ control that lets the authoring agent perform the merge itself?
 ## Observation
 
 The human merge gate was lifted deliberately (decision D-031, recorded via
-agents-home PR #145) with five conditions: all required checks green; an
-independent different-model review with no unresolved findings; branch
-protection satisfied without override; the head SHA re-read at merge time; and
-fail-closed on any uncertainty. Four PRs were then merged agent-side in one
-session:
+agents-home PR #145) with five conditions: all required checks green (CI as
+the authority); an independent different-model review with no unresolved
+findings; branch protection satisfied without bypass or override; the head
+SHA re-read at merge time; and the change meeting Magitech standards (scoped
+diff, local gates, no unrelated work, truthful PR body) — with fail-closed on
+any uncertainty. Four PRs were then merged agent-side in one session:
 
 | PR | Review outcome | `main` after merge |
 | --- | --- | --- |
@@ -42,14 +43,17 @@ session:
 | mth-components#108 (plugin-manager rewrite) | REQUEST_CHANGES (storefront docs still advertised the two providers the PR deletes), then APPROVE | `949e276` |
 | magitech-ui#9 (Coolicons page hook) | REQUEST_CHANGES ×2 (pre-existing mypy drift; then a redundant, conflicting fix), then APPROVE | `5fdfb5f` |
 
-The reviewer blocked two PRs on genuine defects before merge: #108's README and
-PARITY page still advertised provider components the same PR deletes, and #9
-carried a redundant settings-modal fix that conflicted with a better fix
-already on `main` and would have regressed id-keyed model selection. Nine
-delegate review runs covered the four PRs (three each on #145 and #9, two on
-#108, one on #7). Every merge passed the exact head SHA of the reviewed
-commit; merges were held while `mergeStateStatus` was DIRTY or required checks
-were pending. No post-merge regression was observed.
+The reviewer returned REQUEST_CHANGES on three of the four PRs. Two blocks
+caught genuine product defects: #108's README and PARITY page still advertised
+provider components the same PR deletes, and #9 carried a redundant
+settings-modal fix that conflicted with a better fix already on `main` and
+would have regressed id-keyed model selection. The third blocked the D-031
+rule text itself (#145): stale normative wording and a markdown table row
+wrapped across two physical lines. Nine delegate review runs covered the four
+PRs (three each on #145 and #9, two on #108, one on #7). Every merge passed
+the exact head SHA of the reviewed commit; merges were held while
+`mergeStateStatus` was DIRTY or required checks were pending. No post-merge
+regression was observed.
 
 ## Hypothesis for further testing
 
