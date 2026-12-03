@@ -3,6 +3,9 @@
 **Recorded:** 2026-12-03
 **Label:** Hypothesis
 **Evidence type:** Pilot observation plus one workspace decision
+**Status:** Recorded as workspace law (agents-home D-034); awaiting broader testing
+**Limitations:** One workspace, one incident; the enforcement mechanism is
+prose law, not a CI gate, so compliance is currently voluntary.
 
 **Claim (hypothesis):** in an agent home pattern setup, running the per-repo
 setup skill — the one that scaffolds the issue tracker record, triage label

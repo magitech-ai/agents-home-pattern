@@ -84,6 +84,7 @@ See the [initial pilot notes](docs/field-notes/2026-11-initial-pilot.md),
 [checkout and worktree lifecycle](docs/field-notes/2026-12-03-checkout-worktree-lifecycle.md),
 [repo-map drift in practice](docs/field-notes/2026-12-03-repo-map-drift-in-practice.md),
 [reviewer-provider diversity](docs/field-notes/2026-12-03-reviewer-provider-diversity.md),
+[setup skill first](docs/field-notes/2026-12-03-setup-skill-first.md),
 [harness evidence matrix](docs/harness-matrix.md),
 [workflow](docs/WORKFLOW.md), [sources](docs/sources.md), and
 [open questions](docs/open-questions.md).
