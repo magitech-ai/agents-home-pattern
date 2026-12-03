@@ -26,8 +26,8 @@ up when the unmapped repo is the busiest one in the workspace?
 ## Observation
 
 `magitech-ui` had three PRs merged on the session's date (#6 a brand-header
-docs change, #8 a settings-modal type alignment, #9 the Coolicons page hook),
-yet has no entry
+docs change, #8 the DSH web-interaction parity PR — live model catalog in
+Settings, #9 the Coolicons page hook), yet has no entry
 in the canonical `## Other Repos` section of `agents-home/AGENTS.md`, so
 `session_status.py` — which derives its repo list from that section — silently
 omitted it for the entire session. Separately, a navigation *pointer* bullet in

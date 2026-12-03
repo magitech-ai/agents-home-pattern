@@ -16,8 +16,11 @@ state is time-of-session data. The merges themselves reproduce per the
 
 During the session, two of three alternate reviewer providers were unavailable
 (quota exhausted / disabled), so the "different model" independence of the
-agent-merge gate rested on a single reachable provider. Under decision D-031's
-letter the merges were legitimate; under a stricter reading, independence
+agent-merge gate rested on a single reachable provider. Under the session's
+application of decision D-031 the merges were treated as legitimate (the
+reviews ran as independent delegate threads, though none is recorded on the
+PRs themselves — a recording gap the merge-authority note names); under a
+stricter reading, independence
 degraded from "different model" toward "different label".
 
 How many independent reviewer providers does the compensating control require?

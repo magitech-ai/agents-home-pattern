@@ -36,8 +36,10 @@ agents-home PR #145) with five conditions: all required checks green (CI as
 the authority); an independent different-model review with no unresolved
 findings; branch protection satisfied without bypass or override; the head
 SHA re-read at merge time; and the change meeting Magitech standards (scoped
-diff, local gates, no unrelated work, truthful PR body) — with fail-closed on
-any uncertainty. Four PRs were then merged agent-side in one session:
+diff, local gates run, no unrelated work, no secrets, truthful PR body) — with
+fail-closed on any uncertainty. Four PRs were merged agent-side in one session
+(the first, nicegui-ai#7, landed three minutes before the decision PR itself;
+the user's mid-session authorization preceded all four merges):
 
 | PR | Review outcome | `main` after merge |
 | --- | --- | --- |
