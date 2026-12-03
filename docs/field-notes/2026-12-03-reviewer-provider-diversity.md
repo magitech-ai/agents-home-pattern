@@ -25,6 +25,11 @@ Should the gate fail closed below a threshold (fewer than N reachable
 independent providers), and should reviewer-provider diversity be a tracked
 conformance claim rather than an ambient assumption?
 
+The constraint is not hypothetical: the same day, the first reviewer
+delegation for this very evidence PR failed on the same provider's session
+quota, and the review fell back to a second hosted model. One provider family
+was again the only reachable independent reviewer.
+
 ## Related data point
 
 Nine delegate review runs covered the four PRs, including one correct
