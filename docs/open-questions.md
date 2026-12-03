@@ -26,7 +26,10 @@ a future protocol.
   or a mix? How should Windows, containers, remote workspaces, and managed
   machines be handled?
 - How should installation handle collisions, updates, removals, stale links,
-  and a moved canonical checkout?
+  and a moved canonical checkout? Related, from the
+  [checkout-lifecycle note](field-notes/2026-12-03-checkout-worktree-lifecycle.md):
+  how stale may a symlinked checkout *target* run before consumer gates break,
+  and should a freshness check on sibling links be part of the loop?
 - What are each harness's reload, precedence, duplicate-name, and
   project-versus-user-scope rules?
 - Is a directory named `home` materially different from `.agents` or another
@@ -50,12 +53,26 @@ a future protocol.
   whereas tier (3) depends on each host's trigger runtime, sandboxing, and kill
   switch.
 
+## Reviewer and merge authority
+
+- How many independent reviewer providers must be reachable before an
+  agent-merge gate's "different model" guarantee is meaningful, and should the
+  gate fail closed below that threshold? See the
+  [reviewer-provider diversity](field-notes/2026-12-03-reviewer-provider-diversity.md)
+  note and the agent-merge-authority decision below.
+
 ## Decisions
 
 The following choices are recorded as revisable decisions with explicit reopen
 conditions in
 [`../agents-home/docs/DECISIONS.md`](../../agents-home/docs/DECISIONS.md), not
 permanent doctrine:
+
+- **Agent merge authority (D-031):** an agent may merge its own PR once all
+  required checks are green, an independent different-model review has no
+  unresolved findings, branch protection is satisfied without override, and
+  the head SHA is re-verified at merge time; the gate fails closed on any
+  uncertainty, and Stage C auto-merge on checks alone stays blocked.
 
 - **GitHub Discussions scope (D-003):** Discussions are scoped to
   `agents-home-pattern`, not enabled org-wide or on product repos by default.
