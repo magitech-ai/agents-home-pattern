@@ -1,9 +1,12 @@
 # Harness evidence matrix
 
 Scope: the three harnesses already piloted in this workspace — OpenCode,
-Antigravity and Magecode. A cell holds the strongest recorded claim, not a
-capability estimate. "Open question" means no field note recorded the
-behaviour; it is not a claim that the harness cannot do it.
+Antigravity and home-swe-home (the harness piloted as Magecode; the name was
+retired and the prototype line is now archived as `home-swe-home-legacy`).
+Historical field notes keep the name they recorded at the time. A cell holds
+the strongest recorded claim, not a capability estimate. "Open question" means
+no field note recorded the behaviour; it is not a claim that the harness
+cannot do it.
 
 | Capability | OpenCode | Antigravity | home-swe-home |
 | --- | --- | --- | --- |

@@ -21,7 +21,7 @@ body:
     id: harness
     attributes:
       label: Harness and version
-      placeholder: "OpenCode v2.3.0 / Antigravity desktop / Magecode 0.3.0"
+      placeholder: "OpenCode v2.3.0 / Antigravity desktop / home-swe-home(-legacy) 0.3.0 (piloted as Magecode)"
     validations:
       required: true
   - type: input
