@@ -76,6 +76,14 @@ permanent doctrine:
   secrets, truthful PR body); the gate fails closed on any uncertainty, and
   Stage C auto-merge on checks alone stays blocked.
 
+- **Review artifacts (D-032):** an independent review that a merge decision
+  relies on must leave a checkable artifact on the PR itself - verdict,
+  reviewer model family, and the exact reviewed head SHA; a verdict recorded
+  only in a session thread does not satisfy the merge gate. Complements
+  D-031 and extends D-014's durable-audit principle to ad-hoc reviews.
+  Reopen when every PR-bearing repo runs a required `Agent review` check,
+  which then records verdicts itself.
+
 - **GitHub Discussions scope (D-003):** Discussions are scoped to
   `agents-home-pattern`, not enabled org-wide or on product repos by default.
   GitHub describes Discussions as open-form, often without a clear owner, and
