@@ -61,6 +61,11 @@ See the [initial pilot notes](docs/field-notes/2026-11-initial-pilot.md),
 [multi-run reviewer prototype](docs/field-notes/2026-11-20-multi-run-reviewer.md),
 [checkable conformance claims](docs/field-notes/2026-11-20-conformance-claims.md),
 [passive cross-session reminders pilot](docs/field-notes/2026-11-19-passive-reminders-pilot.md),
+[agent merge authority](docs/field-notes/2026-12-03-agent-merge-authority.md),
+[cross-repo stacked PRs](docs/field-notes/2026-12-03-cross-repo-stacked-prs.md),
+[checkout and worktree lifecycle](docs/field-notes/2026-12-03-checkout-worktree-lifecycle.md),
+[repo-map drift in practice](docs/field-notes/2026-12-03-repo-map-drift-in-practice.md),
+[reviewer-provider diversity](docs/field-notes/2026-12-03-reviewer-provider-diversity.md),
 [harness evidence matrix](docs/harness-matrix.md),
 [workflow](docs/WORKFLOW.md), [sources](docs/sources.md), and
 [open questions](docs/open-questions.md).
